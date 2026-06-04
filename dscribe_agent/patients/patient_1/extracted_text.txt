@@ -1,0 +1,56 @@
+=== Page 1 ===
+PATIENT DETAILS:
+NAME: JOHN DOE
+AGE: 58
+GENDER: MALE
+DATE OF ADMISSION: 28/05/2026
+DATE OF DISCHARGE: 31/05/2026
+
+PRIMARY DIAGNOSIS:
+1) ESSENTIAL HYPERTENSION
+2) ACUTE GASTROENTERITIS
+
+CHIEF COMPLAINTS:
+Presented with severe headache, palpitations, and loose stools since 2 days. 
+
+PAST HISTORY:
+Known hypertensive on irregular treatment. No other chronic illnesses.
+
+PHYSICAL EXAMINATION:
+PR-92/min, BP-160/95 mmHg, Temp-98.6F, SPO2-97% at room air.
+CNS-Conscious and oriented.
+
+
+=== Page 2 ===
+CLINICAL LABORATORY REPORT:
+BIOCHEMISTRY:
+TEST NAME          RESULT VALUE    UNIT        REFERENCE RANGE
+SERUM SODIUM       138.00          mmol/L      136 - 146
+SERUM POTASSIUM    6.20            mmol/L      3.5 - 5.0   (CRITICAL HIGH)
+SERUM CREATININE   0.90            mg/dL       0.6 - 1.2
+
+CARDIOLOGY CONSULTATION SHEET:
+Date: 29/05/2026
+Noted severe Hyperkalemia (Serum Potassium: 6.20 mmol/L). 
+Patient requires serial ECGs to check for peaked T-waves. Avoid potassium-sparing drugs or ACE inhibitors. 
+Advise repeat serum electrolytes in 24 hours and strict follow-up.
+
+
+=== Page 3 ===
+DOCTOR'S DRUG CHART & PRESCRIPTION:
+Weight: 72 kg
+REGULAR PRESCRIPTION:
+1. TAB. AMLODIPINE 5MG - Frequency: 1-0-0 (once daily in morning)
+2. TAB. RACIPER 40MG - Frequency: 1-0-0 (before food)
+3. TAB. EMESET 4MG - Frequency: 1-0-1 (twice daily as needed)
+
+
+=== Page 4 ===
+NURSING DOCUMENTATION & MEDICATION LOG:
+Date: 29/05/2026
+
+Vitals: BP-145/88, PR-80
+Medications Administered:
+- TAB. RACIPER 40MG given at 07:30. Sign: Nurse Mary
+- TAB. AMLODIPINE 10MG administered at 08:30. Sign: Nurse Mary (Error: double dose of 10mg given instead of prescribed 5mg!)
+- TAB. EMESET 4MG given at 12:00. Sign: Nurse Mary

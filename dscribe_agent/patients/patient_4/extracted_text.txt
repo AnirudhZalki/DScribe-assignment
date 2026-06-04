@@ -1,0 +1,736 @@
+
+
+### patient_4.pdf ###
+--- Page 1 ---
+HOSPITAL ADMISSION RECORD
+PATIENT DEMOGRAPHICS
+Name: Michael Torres
+Age: 45 years
+Gender: Male
+MRN: MRN-33412
+Admission Date: 2026-05-01
+PRESENTING COMPLAINTS
+Excruciating epigastric pain radiating to back, intractable vomiting for 24 hours.
+INITIAL DIAGNOSES
+Acute Severe Necrotizing Pancreatitis, SIRS.
+
+--- Page 2 ---
+PHYSICIAN PROGRESS NOTE - DAY 1 (2026-05-01)
+SUBJECTIVE:
+Patient reports severe abdominal pain, 9/10.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 3 ---
+NURSING FLOWSHEET - DAY 1 (2026-05-01)
+Morning Shift (0800)
+Vitals: HR 119 bpm | BP 108/56 mmHg | SpO2 95% | Temp 100.1°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Evening Shift (1600)
+Vitals: HR 121 bpm | BP 100/47 mmHg | SpO2 97% | Temp 102.2°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+Night Shift (0000)
+Vitals: HR 113 bpm | BP 89/45 mmHg | SpO2 96% | Temp 101.1°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+
+--- Page 4 ---
+LABORATORY REPORT - DAY 1 (2026-05-01)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 23.0 K/uL (Ref: 4.5-11.0)
+HGB: 13.8 g/dL (Ref: 13.5-17.5)
+PLT: 250 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.63 mg/dL (Ref: 0.6-1.2)
+
+--- Page 5 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 1
+(2026-05-01)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 6 ---
+PHYSICIAN PROGRESS NOTE - DAY 2 (2026-05-02)
+SUBJECTIVE:
+Patient reports severe abdominal pain, 9/10.
+OBJECTIVE:
+Wound vac output serosanguinous. Drain output 50cc purulent fluid.
+ASSESSMENT & PLAN:
+Start broad-spectrum antibiotics (Meropenem) for presumed infected necrosis.
+
+--- Page 7 ---
+NURSING FLOWSHEET - DAY 2 (2026-05-02)
+Morning Shift (0800)
+Vitals: HR 127 bpm | BP 101/60 mmHg | SpO2 96% | Temp 102.6°F
+Notes: Patient ambulated in hallway with assistance.
+Evening Shift (1600)
+Vitals: HR 128 bpm | BP 90/59 mmHg | SpO2 94% | Temp 99.6°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 114 bpm | BP 99/45 mmHg | SpO2 99% | Temp 100.5°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 8 ---
+LABORATORY REPORT - DAY 2 (2026-05-02)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 21.9 K/uL (Ref: 4.5-11.0)
+HGB: 14.4 g/dL (Ref: 13.5-17.5)
+PLT: 235 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.28 mg/dL (Ref: 0.6-1.2)
+
+--- Page 9 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 2
+(2026-05-02)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 10 ---
+PHYSICIAN PROGRESS NOTE - DAY 3 (2026-05-03)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+CT shows 50% pancreatic necrosis, newly developing fluid collections.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 11 ---
+NURSING FLOWSHEET - DAY 3 (2026-05-03)
+Morning Shift (0800)
+Vitals: HR 112 bpm | BP 97/65 mmHg | SpO2 97% | Temp 102.1°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 120 bpm | BP 110/62 mmHg | SpO2 94% | Temp 100.0°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 110 bpm | BP 95/50 mmHg | SpO2 96% | Temp 99.2°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+
+--- Page 12 ---
+LABORATORY REPORT - DAY 3 (2026-05-03)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 24.5 K/uL (Ref: 4.5-11.0)
+HGB: 13.1 g/dL (Ref: 13.5-17.5)
+PLT: 184 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 134 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.09 mg/dL (Ref: 0.6-1.2)
+
+--- Page 13 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 3
+(2026-05-03)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Meropenem 500mg IV q8h (DISCREPANCY: Prescribed was 1g)
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 14 ---
+PHYSICIAN PROGRESS NOTE - DAY 4 (2026-05-04)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+Wound vac output serosanguinous. Drain output 50cc purulent fluid.
+ASSESSMENT & PLAN:
+Advance diet slowly. Transition to oral analgesics.
+
+--- Page 15 ---
+NURSING FLOWSHEET - DAY 4 (2026-05-04)
+Morning Shift (0800)
+Vitals: HR 101 bpm | BP 102/48 mmHg | SpO2 95% | Temp 100.1°F
+Notes: Patient ambulated in hallway with assistance.
+Evening Shift (1600)
+Vitals: HR 122 bpm | BP 97/47 mmHg | SpO2 98% | Temp 99.5°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+Night Shift (0000)
+Vitals: HR 111 bpm | BP 92/62 mmHg | SpO2 99% | Temp 99.8°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+
+--- Page 16 ---
+LABORATORY REPORT - DAY 4 (2026-05-04)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 18.5 K/uL (Ref: 4.5-11.0)
+HGB: 14.7 g/dL (Ref: 13.5-17.5)
+PLT: 167 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.13 mg/dL (Ref: 0.6-1.2)
+
+--- Page 17 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 4
+(2026-05-04)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 18 ---
+PHYSICIAN PROGRESS NOTE - DAY 5 (2026-05-05)
+SUBJECTIVE:
+Feeling febrile, chills overnight.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Advance diet slowly. Transition to oral analgesics.
+
+--- Page 19 ---
+NURSING FLOWSHEET - DAY 5 (2026-05-05)
+Morning Shift (0800)
+Vitals: HR 105 bpm | BP 106/53 mmHg | SpO2 98% | Temp 99.6°F
+Notes: Patient ambulated in hallway with assistance.
+Evening Shift (1600)
+Vitals: HR 114 bpm | BP 99/55 mmHg | SpO2 95% | Temp 101.1°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+Night Shift (0000)
+Vitals: HR 125 bpm | BP 99/61 mmHg | SpO2 97% | Temp 100.1°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+
+--- Page 20 ---
+LABORATORY REPORT - DAY 5 (2026-05-05)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 22.2 K/uL (Ref: 4.5-11.0)
+HGB: 14.5 g/dL (Ref: 13.5-17.5)
+PLT: 185 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.3 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.19 mg/dL (Ref: 0.6-1.2)
+
+--- Page 21 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 5
+(2026-05-05)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 22 ---
+PHYSICIAN PROGRESS NOTE - DAY 6 (2026-05-06)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+Abdomen soft, bowel sounds present in all four quadrants.
+ASSESSMENT & PLAN:
+Advance diet slowly. Transition to oral analgesics.
+
+--- Page 23 ---
+NURSING FLOWSHEET - DAY 6 (2026-05-06)
+Morning Shift (0800)
+Vitals: HR 108 bpm | BP 100/53 mmHg | SpO2 95% | Temp 99.3°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Evening Shift (1600)
+Vitals: HR 115 bpm | BP 110/63 mmHg | SpO2 99% | Temp 100.9°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Night Shift (0000)
+Vitals: HR 122 bpm | BP 107/45 mmHg | SpO2 94% | Temp 99.5°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+
+--- Page 24 ---
+LABORATORY REPORT - DAY 6 (2026-05-06)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 21.3 K/uL (Ref: 4.5-11.0)
+HGB: 13.9 g/dL (Ref: 13.5-17.5)
+PLT: 207 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 135 mmol/L (Ref: 136-145)
+Potassium: 3.3 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.43 mg/dL (Ref: 0.6-1.2)
+
+--- Page 25 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 6
+(2026-05-06)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 26 ---
+PHYSICIAN PROGRESS NOTE - DAY 7 (2026-05-07)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+CT shows 50% pancreatic necrosis, newly developing fluid collections.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 27 ---
+NURSING FLOWSHEET - DAY 7 (2026-05-07)
+Morning Shift (0800)
+Vitals: HR 118 bpm | BP 105/52 mmHg | SpO2 99% | Temp 102.5°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 101 bpm | BP 105/64 mmHg | SpO2 96% | Temp 102.7°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 118 bpm | BP 108/58 mmHg | SpO2 95% | Temp 99.2°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 28 ---
+LABORATORY REPORT - DAY 7 (2026-05-07)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 21.8 K/uL (Ref: 4.5-11.0)
+HGB: 14.4 g/dL (Ref: 13.5-17.5)
+PLT: 209 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 3.9 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.37 mg/dL (Ref: 0.6-1.2)
+
+--- Page 29 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 7
+(2026-05-07)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 30 ---
+SPECIALIST CONSULTATION - DAY 7 (2026-05-07)
+Consulting Service: General Surgery
+Impression: Infected pancreatic necrosis. Plan for step-up approach. Interventional radiology to place
+percutaneous drains today. If no clinical improvement, will schedule for VARD (Video-Assisted
+Retroperitoneal Debridement).
+
+--- Page 31 ---
+PHYSICIAN PROGRESS NOTE - DAY 8 (2026-05-08)
+SUBJECTIVE:
+Feeling febrile, chills overnight.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 32 ---
+NURSING FLOWSHEET - DAY 8 (2026-05-08)
+Morning Shift (0800)
+Vitals: HR 107 bpm | BP 95/57 mmHg | SpO2 96% | Temp 99.7°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Evening Shift (1600)
+Vitals: HR 104 bpm | BP 91/46 mmHg | SpO2 96% | Temp 101.7°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 127 bpm | BP 102/47 mmHg | SpO2 98% | Temp 102.5°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+
+--- Page 33 ---
+LABORATORY REPORT - DAY 8 (2026-05-08)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 24.6 K/uL (Ref: 4.5-11.0)
+HGB: 13.0 g/dL (Ref: 13.5-17.5)
+PLT: 165 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 136 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.67 mg/dL (Ref: 0.6-1.2)
+
+--- Page 34 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 8
+(2026-05-08)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 35 ---
+PHYSICIAN PROGRESS NOTE - DAY 9 (2026-05-09)
+SUBJECTIVE:
+Feeling febrile, chills overnight.
+OBJECTIVE:
+Wound vac output serosanguinous. Drain output 50cc purulent fluid.
+ASSESSMENT & PLAN:
+Start broad-spectrum antibiotics (Meropenem) for presumed infected necrosis.
+
+--- Page 36 ---
+NURSING FLOWSHEET - DAY 9 (2026-05-09)
+Morning Shift (0800)
+Vitals: HR 112 bpm | BP 90/55 mmHg | SpO2 97% | Temp 102.3°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+Evening Shift (1600)
+Vitals: HR 119 bpm | BP 92/53 mmHg | SpO2 96% | Temp 102.4°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 120 bpm | BP 107/56 mmHg | SpO2 97% | Temp 99.1°F
+Notes: NG tube placed to low intermittent suction. Output 300cc bilious.
+
+--- Page 37 ---
+LABORATORY REPORT - DAY 9 (2026-05-09)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 22.9 K/uL (Ref: 4.5-11.0)
+HGB: 13.2 g/dL (Ref: 13.5-17.5)
+PLT: 183 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 3.3 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.8 mg/dL (Ref: 0.6-1.2)
+
+--- Page 38 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 9
+(2026-05-09)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 39 ---
+PHYSICIAN PROGRESS NOTE - DAY 10 (2026-05-10)
+SUBJECTIVE:
+Patient reports severe abdominal pain, 9/10.
+OBJECTIVE:
+Wound vac output serosanguinous. Drain output 50cc purulent fluid.
+ASSESSMENT & PLAN:
+Advance diet slowly. Transition to oral analgesics.
+
+--- Page 40 ---
+NURSING FLOWSHEET - DAY 10 (2026-05-10)
+Morning Shift (0800)
+Vitals: HR 130 bpm | BP 107/60 mmHg | SpO2 98% | Temp 102.0°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 121 bpm | BP 107/56 mmHg | SpO2 95% | Temp 99.1°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 124 bpm | BP 86/51 mmHg | SpO2 95% | Temp 102.0°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+
+--- Page 41 ---
+LABORATORY REPORT - DAY 10 (2026-05-10)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 20.6 K/uL (Ref: 4.5-11.0)
+HGB: 13.8 g/dL (Ref: 13.5-17.5)
+PLT: 181 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 132 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.17 mg/dL (Ref: 0.6-1.2)
+
+--- Page 42 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 10
+(2026-05-10)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 43 ---
+PHYSICIAN PROGRESS NOTE - DAY 11 (2026-05-11)
+SUBJECTIVE:
+Feeling febrile, chills overnight.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Start broad-spectrum antibiotics (Meropenem) for presumed infected necrosis.
+
+--- Page 44 ---
+NURSING FLOWSHEET - DAY 11 (2026-05-11)
+Morning Shift (0800)
+Vitals: HR 103 bpm | BP 89/60 mmHg | SpO2 94% | Temp 101.1°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Evening Shift (1600)
+Vitals: HR 101 bpm | BP 98/47 mmHg | SpO2 98% | Temp 99.3°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 115 bpm | BP 97/45 mmHg | SpO2 99% | Temp 102.3°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 45 ---
+LABORATORY REPORT - DAY 11 (2026-05-11)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 21.5 K/uL (Ref: 4.5-11.0)
+HGB: 13.0 g/dL (Ref: 13.5-17.5)
+PLT: 249 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 132 mmol/L (Ref: 136-145)
+Potassium: 3.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.22 mg/dL (Ref: 0.6-1.2)
+
+--- Page 46 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 11
+(2026-05-11)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 47 ---
+PHYSICIAN PROGRESS NOTE - DAY 12 (2026-05-12)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Advance diet slowly. Transition to oral analgesics.
+
+--- Page 48 ---
+NURSING FLOWSHEET - DAY 12 (2026-05-12)
+Morning Shift (0800)
+Vitals: HR 126 bpm | BP 100/61 mmHg | SpO2 95% | Temp 101.0°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 107 bpm | BP 103/59 mmHg | SpO2 94% | Temp 101.9°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 130 bpm | BP 88/58 mmHg | SpO2 96% | Temp 100.9°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 49 ---
+LABORATORY REPORT - DAY 12 (2026-05-12)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 19.5 K/uL (Ref: 4.5-11.0)
+HGB: 13.5 g/dL (Ref: 13.5-17.5)
+PLT: 211 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.8 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.51 mg/dL (Ref: 0.6-1.2)
+
+--- Page 50 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 12
+(2026-05-12)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 51 ---
+PHYSICIAN PROGRESS NOTE - DAY 13 (2026-05-13)
+SUBJECTIVE:
+Patient reports severe abdominal pain, 9/10.
+OBJECTIVE:
+CT shows 50% pancreatic necrosis, newly developing fluid collections.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 52 ---
+NURSING FLOWSHEET - DAY 13 (2026-05-13)
+Morning Shift (0800)
+Vitals: HR 124 bpm | BP 94/64 mmHg | SpO2 95% | Temp 99.6°F
+Notes: PCA pump refilled. Patient using PCA frequently.
+Evening Shift (1600)
+Vitals: HR 107 bpm | BP 99/57 mmHg | SpO2 96% | Temp 100.3°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 129 bpm | BP 95/58 mmHg | SpO2 98% | Temp 102.2°F
+Notes: JP drain emptied, site clean and dry.
+
+--- Page 53 ---
+LABORATORY REPORT - DAY 13 (2026-05-13)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 22.5 K/uL (Ref: 4.5-11.0)
+HGB: 14.6 g/dL (Ref: 13.5-17.5)
+PLT: 197 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 133 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.31 mg/dL (Ref: 0.6-1.2)
+
+--- Page 54 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 13
+(2026-05-13)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 55 ---
+PHYSICIAN PROGRESS NOTE - DAY 14 (2026-05-14)
+SUBJECTIVE:
+Nausea improved, but pain persists with movement.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 56 ---
+NURSING FLOWSHEET - DAY 14 (2026-05-14)
+Morning Shift (0800)
+Vitals: HR 123 bpm | BP 91/54 mmHg | SpO2 94% | Temp 99.8°F
+Notes: Patient ambulated in hallway with assistance.
+Evening Shift (1600)
+Vitals: HR 107 bpm | BP 87/63 mmHg | SpO2 94% | Temp 102.1°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 115 bpm | BP 91/56 mmHg | SpO2 97% | Temp 100.5°F
+Notes: JP drain emptied, site clean and dry.
+
+--- Page 57 ---
+LABORATORY REPORT - DAY 14 (2026-05-14)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 21.0 K/uL (Ref: 4.5-11.0)
+HGB: 14.0 g/dL (Ref: 13.5-17.5)
+PLT: 231 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 133 mmol/L (Ref: 136-145)
+Potassium: 3.6 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.1 mg/dL (Ref: 0.6-1.2)
+
+--- Page 58 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 14
+(2026-05-14)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 59 ---
+PHYSICIAN PROGRESS NOTE - DAY 15 (2026-05-15)
+SUBJECTIVE:
+Feeling febrile, chills overnight.
+OBJECTIVE:
+Abdomen soft, bowel sounds present in all four quadrants.
+ASSESSMENT & PLAN:
+Aggressive IV fluid resuscitation. NPO. PCA pump for pain.
+
+--- Page 60 ---
+NURSING FLOWSHEET - DAY 15 (2026-05-15)
+Morning Shift (0800)
+Vitals: HR 129 bpm | BP 85/65 mmHg | SpO2 98% | Temp 100.0°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 105 bpm | BP 108/50 mmHg | SpO2 96% | Temp 102.7°F
+Notes: JP drain emptied, site clean and dry.
+Night Shift (0000)
+Vitals: HR 125 bpm | BP 99/49 mmHg | SpO2 96% | Temp 100.8°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 61 ---
+LABORATORY REPORT - DAY 15 (2026-05-15)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 24.0 K/uL (Ref: 4.5-11.0)
+HGB: 13.4 g/dL (Ref: 13.5-17.5)
+PLT: 186 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 138 mmol/L (Ref: 136-145)
+Potassium: 3.3 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.42 mg/dL (Ref: 0.6-1.2)
+
+--- Page 62 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 15
+(2026-05-15)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 63 ---
+PHYSICIAN PROGRESS NOTE - DAY 16 (2026-05-16)
+SUBJECTIVE:
+Tolerating clear liquids, pain manageable on oral meds.
+OBJECTIVE:
+Abdomen distended, exquisitely tender in epigastrium. No rebound.
+ASSESSMENT & PLAN:
+Start broad-spectrum antibiotics (Meropenem) for presumed infected necrosis.
+
+--- Page 64 ---
+NURSING FLOWSHEET - DAY 16 (2026-05-16)
+Morning Shift (0800)
+Vitals: HR 102 bpm | BP 108/49 mmHg | SpO2 96% | Temp 101.4°F
+Notes: JP drain emptied, site clean and dry.
+Evening Shift (1600)
+Vitals: HR 126 bpm | BP 90/49 mmHg | SpO2 94% | Temp 100.5°F
+Notes: Patient ambulated in hallway with assistance.
+Night Shift (0000)
+Vitals: HR 111 bpm | BP 99/48 mmHg | SpO2 99% | Temp 100.1°F
+Notes: Patient ambulated in hallway with assistance.
+
+--- Page 65 ---
+LABORATORY REPORT - DAY 16 (2026-05-16)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 23.9 K/uL (Ref: 4.5-11.0)
+HGB: 13.3 g/dL (Ref: 13.5-17.5)
+PLT: 151 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 135 mmol/L (Ref: 136-145)
+Potassium: 3.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.75 mg/dL (Ref: 0.6-1.2)
+
+--- Page 66 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 16
+(2026-05-16)
+Medication: Lactated Ringers | Dose: 250 cc/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Hydromorphone PCA | Dose: 0.2 mg | Route: IV | Freq: q10min PRN
+Administered: Given as prescribed.
+Medication: Meropenem | Dose: 1 g | Route: IV | Freq: q8h
+Administered: Given as prescribed.
+Medication: Pantoprazole | Dose: 40 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 67 ---
+DISCHARGE PLANNING & SUMMARY
+Discharge Date: 2026-05-17
+DISCHARGE DIAGNOSES:
+Acute Necrotizing Pancreatitis (Infected), Sepsis (Resolved), Acute Kidney Injury (Resolved).
+DISCHARGE MEDICATIONS:
+- Creon 24,000 units PO with meals
+- Oxycodone 5mg PO q6h PRN pain
+- Ciprofloxacin 500mg PO BID

@@ -1,0 +1,651 @@
+
+
+### patient_5.pdf ###
+--- Page 1 ---
+HOSPITAL ADMISSION RECORD
+PATIENT DEMOGRAPHICS
+Name: Robert Chen
+Age: 78 years
+Gender: Male
+MRN: MRN-11099
+Admission Date: 2026-05-01
+PRESENTING COMPLAINTS
+Progressive lower extremity edema, orthopnea, weight gain of 15 lbs over 2 weeks.
+INITIAL DIAGNOSES
+Acute Decompensated Congestive Heart Failure, Atrial Fibrillation with RVR, AKI.
+
+--- Page 2 ---
+PHYSICIAN PROGRESS NOTE - DAY 1 (2026-05-01)
+SUBJECTIVE:
+Breathing slightly easier, but legs still very swollen.
+OBJECTIVE:
+Urine output 3.5L after Lasix bolus. Edema decreasing.
+ASSESSMENT & PLAN:
+Monitor renal function closely with aggressive diuresis.
+
+--- Page 3 ---
+NURSING FLOWSHEET - DAY 1 (2026-05-01)
+Morning Shift (0800)
+Vitals: HR 113 bpm | BP 147/80 mmHg | SpO2 89% | Temp 98.7°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Evening Shift (1600)
+Vitals: HR 97 bpm | BP 114/60 mmHg | SpO2 90% | Temp 98.4°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Night Shift (0000)
+Vitals: HR 113 bpm | BP 149/65 mmHg | SpO2 94% | Temp 98.6°F
+Notes: Weight down 2.5 kg from admission.
+
+--- Page 4 ---
+LABORATORY REPORT - DAY 1 (2026-05-01)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 8.4 K/uL (Ref: 4.5-11.0)
+HGB: 10.7 g/dL (Ref: 13.5-17.5)
+PLT: 166 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 130 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.4 mg/dL (Ref: 0.6-1.2)
+
+--- Page 5 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 1
+(2026-05-01)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 6 ---
+PHYSICIAN PROGRESS NOTE - DAY 2 (2026-05-02)
+SUBJECTIVE:
+Complains of palpitations and dizzy spells.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+Monitor renal function closely with aggressive diuresis.
+
+--- Page 7 ---
+NURSING FLOWSHEET - DAY 2 (2026-05-02)
+Morning Shift (0800)
+Vitals: HR 138 bpm | BP 142/84 mmHg | SpO2 88% | Temp 97.8°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Evening Shift (1600)
+Vitals: HR 122 bpm | BP 134/78 mmHg | SpO2 88% | Temp 98.3°F
+Notes: Patient resting in chair, head of bed elevated.
+Night Shift (0000)
+Vitals: HR 80 bpm | BP 137/76 mmHg | SpO2 88% | Temp 98.0°F
+Notes: Patient resting in chair, head of bed elevated.
+
+--- Page 8 ---
+LABORATORY REPORT - DAY 2 (2026-05-02)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 7.7 K/uL (Ref: 4.5-11.0)
+HGB: 10.6 g/dL (Ref: 13.5-17.5)
+PLT: 144 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 133 mmol/L (Ref: 136-145)
+Potassium: 6.0 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.15 mg/dL (Ref: 0.6-1.2)
+
+--- Page 9 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 2
+(2026-05-02)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 10 ---
+PHYSICIAN PROGRESS NOTE - DAY 3 (2026-05-03)
+SUBJECTIVE:
+Feels much better, walking to bathroom without getting winded.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+IV Furosemide 80mg BID. Strict I/O. Daily weights.
+
+--- Page 11 ---
+NURSING FLOWSHEET - DAY 3 (2026-05-03)
+Morning Shift (0800)
+Vitals: HR 97 bpm | BP 128/84 mmHg | SpO2 92% | Temp 98.6°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Evening Shift (1600)
+Vitals: HR 105 bpm | BP 120/87 mmHg | SpO2 90% | Temp 97.7°F
+Notes: Weight down 2.5 kg from admission.
+Night Shift (0000)
+Vitals: HR 118 bpm | BP 138/78 mmHg | SpO2 94% | Temp 98.9°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+
+--- Page 12 ---
+LABORATORY REPORT - DAY 3 (2026-05-03)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 8.6 K/uL (Ref: 4.5-11.0)
+HGB: 10.2 g/dL (Ref: 13.5-17.5)
+PLT: 173 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 134 mmol/L (Ref: 136-145)
+Potassium: 5.9 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.86 mg/dL (Ref: 0.6-1.2)
+
+--- Page 13 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 3
+(2026-05-03)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 14 ---
+PHYSICIAN PROGRESS NOTE - DAY 4 (2026-05-04)
+SUBJECTIVE:
+Complains of palpitations and dizzy spells.
+OBJECTIVE:
+JVP elevated to mandible. 3+ pitting edema to thighs. Bilateral crackles.
+ASSESSMENT & PLAN:
+Transition to oral Torsemide. Resume home medications.
+
+--- Page 15 ---
+NURSING FLOWSHEET - DAY 4 (2026-05-04)
+Morning Shift (0800)
+Vitals: HR 124 bpm | BP 111/82 mmHg | SpO2 91% | Temp 98.4°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Evening Shift (1600)
+Vitals: HR 139 bpm | BP 138/88 mmHg | SpO2 90% | Temp 98.2°F
+Notes: Weight down 2.5 kg from admission.
+Night Shift (0000)
+Vitals: HR 129 bpm | BP 130/68 mmHg | SpO2 93% | Temp 98.6°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+
+--- Page 16 ---
+LABORATORY REPORT - DAY 4 (2026-05-04)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.9 K/uL (Ref: 4.5-11.0)
+HGB: 10.0 g/dL (Ref: 13.5-17.5)
+PLT: 160 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 134 mmol/L (Ref: 136-145)
+Potassium: 4.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.46 mg/dL (Ref: 0.6-1.2)
+
+--- Page 17 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 4
+(2026-05-04)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 18 ---
+PHYSICIAN PROGRESS NOTE - DAY 5 (2026-05-05)
+SUBJECTIVE:
+Patient reports severe shortness of breath when lying flat.
+OBJECTIVE:
+Urine output 3.5L after Lasix bolus. Edema decreasing.
+ASSESSMENT & PLAN:
+Transition to oral Torsemide. Resume home medications.
+
+--- Page 19 ---
+NURSING FLOWSHEET - DAY 5 (2026-05-05)
+Morning Shift (0800)
+Vitals: HR 132 bpm | BP 131/66 mmHg | SpO2 88% | Temp 98.0°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Evening Shift (1600)
+Vitals: HR 122 bpm | BP 111/69 mmHg | SpO2 91% | Temp 98.8°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Night Shift (0000)
+Vitals: HR 133 bpm | BP 138/63 mmHg | SpO2 90% | Temp 97.9°F
+Notes: Patient resting in chair, head of bed elevated.
+
+--- Page 20 ---
+LABORATORY REPORT - DAY 5 (2026-05-05)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.7 K/uL (Ref: 4.5-11.0)
+HGB: 9.9 g/dL (Ref: 13.5-17.5)
+PLT: 154 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 131 mmol/L (Ref: 136-145)
+Potassium: 5.2 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.48 mg/dL (Ref: 0.6-1.2)
+Potassium: 6.3 mmol/L (Ref: 3.5-5.0) *** CRITICAL HIGH ***
+
+--- Page 21 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 5
+(2026-05-05)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 22 ---
+PHYSICIAN PROGRESS NOTE - DAY 6 (2026-05-06)
+SUBJECTIVE:
+Patient reports severe shortness of breath when lying flat.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+Start Amiodarone drip for rate control. Hold home Metoprolol.
+
+--- Page 23 ---
+NURSING FLOWSHEET - DAY 6 (2026-05-06)
+Morning Shift (0800)
+Vitals: HR 88 bpm | BP 122/63 mmHg | SpO2 93% | Temp 97.5°F
+Notes: Weight down 2.5 kg from admission.
+Evening Shift (1600)
+Vitals: HR 123 bpm | BP 132/68 mmHg | SpO2 89% | Temp 98.9°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Night Shift (0000)
+Vitals: HR 121 bpm | BP 113/62 mmHg | SpO2 89% | Temp 98.1°F
+Notes: Weight down 2.5 kg from admission.
+
+--- Page 24 ---
+LABORATORY REPORT - DAY 6 (2026-05-06)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.8 K/uL (Ref: 4.5-11.0)
+HGB: 9.5 g/dL (Ref: 13.5-17.5)
+PLT: 173 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 133 mmol/L (Ref: 136-145)
+Potassium: 5.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 3.1 mg/dL (Ref: 0.6-1.2)
+
+--- Page 25 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 6
+(2026-05-06)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 26 ---
+PHYSICIAN PROGRESS NOTE - DAY 7 (2026-05-07)
+SUBJECTIVE:
+Breathing slightly easier, but legs still very swollen.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+IV Furosemide 80mg BID. Strict I/O. Daily weights.
+
+--- Page 27 ---
+NURSING FLOWSHEET - DAY 7 (2026-05-07)
+Morning Shift (0800)
+Vitals: HR 122 bpm | BP 121/88 mmHg | SpO2 92% | Temp 98.4°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Evening Shift (1600)
+Vitals: HR 94 bpm | BP 116/64 mmHg | SpO2 91% | Temp 97.7°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Night Shift (0000)
+Vitals: HR 94 bpm | BP 119/77 mmHg | SpO2 90% | Temp 98.9°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+
+--- Page 28 ---
+LABORATORY REPORT - DAY 7 (2026-05-07)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.7 K/uL (Ref: 4.5-11.0)
+HGB: 10.4 g/dL (Ref: 13.5-17.5)
+PLT: 153 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 136 mmol/L (Ref: 136-145)
+Potassium: 4.9 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.88 mg/dL (Ref: 0.6-1.2)
+
+--- Page 29 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 7
+(2026-05-07)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 30 ---
+SPECIALIST CONSULTATION - DAY 7 (2026-05-07)
+Consulting Service: Cardiology
+Impression: ADHF with Afib RVR. High risk given baseline CKD. Proceed with aggressive diuresis. If
+rate not controlled, consider TEE and cardioversion. Discontinue Spironolactone due to rising
+potassium.
+
+--- Page 31 ---
+PHYSICIAN PROGRESS NOTE - DAY 8 (2026-05-08)
+SUBJECTIVE:
+Breathing slightly easier, but legs still very swollen.
+OBJECTIVE:
+Rhythm controlled (Afib rate 80s). Lungs clear to auscultation.
+ASSESSMENT & PLAN:
+IV Furosemide 80mg BID. Strict I/O. Daily weights.
+
+--- Page 32 ---
+NURSING FLOWSHEET - DAY 8 (2026-05-08)
+Morning Shift (0800)
+Vitals: HR 130 bpm | BP 123/85 mmHg | SpO2 91% | Temp 97.8°F
+Notes: Weight down 2.5 kg from admission.
+Evening Shift (1600)
+Vitals: HR 138 bpm | BP 112/71 mmHg | SpO2 93% | Temp 98.1°F
+Notes: Weight down 2.5 kg from admission.
+Night Shift (0000)
+Vitals: HR 115 bpm | BP 127/74 mmHg | SpO2 88% | Temp 97.8°F
+Notes: Patient resting in chair, head of bed elevated.
+
+--- Page 33 ---
+LABORATORY REPORT - DAY 8 (2026-05-08)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 7.6 K/uL (Ref: 4.5-11.0)
+HGB: 10.5 g/dL (Ref: 13.5-17.5)
+PLT: 175 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 132 mmol/L (Ref: 136-145)
+Potassium: 5.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.12 mg/dL (Ref: 0.6-1.2)
+
+--- Page 34 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 8
+(2026-05-08)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 35 ---
+PHYSICIAN PROGRESS NOTE - DAY 9 (2026-05-09)
+SUBJECTIVE:
+Breathing slightly easier, but legs still very swollen.
+OBJECTIVE:
+Rhythm controlled (Afib rate 80s). Lungs clear to auscultation.
+ASSESSMENT & PLAN:
+Start Amiodarone drip for rate control. Hold home Metoprolol.
+
+--- Page 36 ---
+NURSING FLOWSHEET - DAY 9 (2026-05-09)
+Morning Shift (0800)
+Vitals: HR 104 bpm | BP 133/79 mmHg | SpO2 93% | Temp 98.9°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Evening Shift (1600)
+Vitals: HR 101 bpm | BP 117/90 mmHg | SpO2 91% | Temp 98.8°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Night Shift (0000)
+Vitals: HR 111 bpm | BP 146/83 mmHg | SpO2 90% | Temp 98.3°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+
+--- Page 37 ---
+LABORATORY REPORT - DAY 9 (2026-05-09)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 7.0 K/uL (Ref: 4.5-11.0)
+HGB: 10.9 g/dL (Ref: 13.5-17.5)
+PLT: 132 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 133 mmol/L (Ref: 136-145)
+Potassium: 5.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 3.27 mg/dL (Ref: 0.6-1.2)
+
+--- Page 38 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 9
+(2026-05-09)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 39 ---
+PHYSICIAN PROGRESS NOTE - DAY 10 (2026-05-10)
+SUBJECTIVE:
+Complains of palpitations and dizzy spells.
+OBJECTIVE:
+Rhythm controlled (Afib rate 80s). Lungs clear to auscultation.
+ASSESSMENT & PLAN:
+Transition to oral Torsemide. Resume home medications.
+
+--- Page 40 ---
+NURSING FLOWSHEET - DAY 10 (2026-05-10)
+Morning Shift (0800)
+Vitals: HR 110 bpm | BP 158/87 mmHg | SpO2 91% | Temp 98.5°F
+Notes: Patient resting in chair, head of bed elevated.
+Evening Shift (1600)
+Vitals: HR 124 bpm | BP 160/87 mmHg | SpO2 88% | Temp 97.6°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Night Shift (0000)
+Vitals: HR 120 bpm | BP 151/74 mmHg | SpO2 88% | Temp 98.0°F
+Notes: Weight down 2.5 kg from admission.
+
+--- Page 41 ---
+LABORATORY REPORT - DAY 10 (2026-05-10)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.7 K/uL (Ref: 4.5-11.0)
+HGB: 9.7 g/dL (Ref: 13.5-17.5)
+PLT: 154 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 132 mmol/L (Ref: 136-145)
+Potassium: 4.1 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.2 mg/dL (Ref: 0.6-1.2)
+
+--- Page 42 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 10
+(2026-05-10)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 43 ---
+PHYSICIAN PROGRESS NOTE - DAY 11 (2026-05-11)
+SUBJECTIVE:
+Complains of palpitations and dizzy spells.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+Transition to oral Torsemide. Resume home medications.
+
+--- Page 44 ---
+NURSING FLOWSHEET - DAY 11 (2026-05-11)
+Morning Shift (0800)
+Vitals: HR 136 bpm | BP 115/73 mmHg | SpO2 89% | Temp 98.5°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Evening Shift (1600)
+Vitals: HR 94 bpm | BP 149/79 mmHg | SpO2 93% | Temp 97.6°F
+Notes: Weight down 2.5 kg from admission.
+Night Shift (0000)
+Vitals: HR 86 bpm | BP 130/71 mmHg | SpO2 89% | Temp 98.3°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+
+--- Page 45 ---
+LABORATORY REPORT - DAY 11 (2026-05-11)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 7.3 K/uL (Ref: 4.5-11.0)
+HGB: 9.5 g/dL (Ref: 13.5-17.5)
+PLT: 123 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 134 mmol/L (Ref: 136-145)
+Potassium: 6.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.11 mg/dL (Ref: 0.6-1.2)
+
+--- Page 46 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 11
+(2026-05-11)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 47 ---
+PHYSICIAN PROGRESS NOTE - DAY 12 (2026-05-12)
+SUBJECTIVE:
+Patient reports severe shortness of breath when lying flat.
+OBJECTIVE:
+Urine output 3.5L after Lasix bolus. Edema decreasing.
+ASSESSMENT & PLAN:
+Monitor renal function closely with aggressive diuresis.
+
+--- Page 48 ---
+NURSING FLOWSHEET - DAY 12 (2026-05-12)
+Morning Shift (0800)
+Vitals: HR 87 bpm | BP 130/65 mmHg | SpO2 88% | Temp 97.6°F
+Notes: Patient resting in chair, head of bed elevated.
+Evening Shift (1600)
+Vitals: HR 97 bpm | BP 157/70 mmHg | SpO2 88% | Temp 98.5°F
+Notes: Telemetry shows Afib with RVR, MD notified.
+Night Shift (0000)
+Vitals: HR 135 bpm | BP 155/76 mmHg | SpO2 92% | Temp 98.5°F
+Notes: Patient resting in chair, head of bed elevated.
+
+--- Page 49 ---
+LABORATORY REPORT - DAY 12 (2026-05-12)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.1 K/uL (Ref: 4.5-11.0)
+HGB: 10.4 g/dL (Ref: 13.5-17.5)
+PLT: 127 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 135 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.07 mg/dL (Ref: 0.6-1.2)
+
+--- Page 50 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 12
+(2026-05-12)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 51 ---
+PHYSICIAN PROGRESS NOTE - DAY 13 (2026-05-13)
+SUBJECTIVE:
+Patient reports severe shortness of breath when lying flat.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+Start Amiodarone drip for rate control. Hold home Metoprolol.
+
+--- Page 52 ---
+NURSING FLOWSHEET - DAY 13 (2026-05-13)
+Morning Shift (0800)
+Vitals: HR 97 bpm | BP 110/63 mmHg | SpO2 93% | Temp 98.0°F
+Notes: Weight down 2.5 kg from admission.
+Evening Shift (1600)
+Vitals: HR 98 bpm | BP 131/67 mmHg | SpO2 94% | Temp 98.3°F
+Notes: Patient resting in chair, head of bed elevated.
+Night Shift (0000)
+Vitals: HR 80 bpm | BP 111/79 mmHg | SpO2 92% | Temp 98.1°F
+Notes: Patient resting in chair, head of bed elevated.
+
+--- Page 53 ---
+LABORATORY REPORT - DAY 13 (2026-05-13)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 7.5 K/uL (Ref: 4.5-11.0)
+HGB: 10.2 g/dL (Ref: 13.5-17.5)
+PLT: 161 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 131 mmol/L (Ref: 136-145)
+Potassium: 4.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 3.41 mg/dL (Ref: 0.6-1.2)
+
+--- Page 54 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 13
+(2026-05-13)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 55 ---
+PHYSICIAN PROGRESS NOTE - DAY 14 (2026-05-14)
+SUBJECTIVE:
+Feels much better, walking to bathroom without getting winded.
+OBJECTIVE:
+ECG shows Atrial Fibrillation rate 130s. No ischemic changes.
+ASSESSMENT & PLAN:
+Start Amiodarone drip for rate control. Hold home Metoprolol.
+
+--- Page 56 ---
+NURSING FLOWSHEET - DAY 14 (2026-05-14)
+Morning Shift (0800)
+Vitals: HR 121 bpm | BP 125/69 mmHg | SpO2 92% | Temp 98.5°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+Evening Shift (1600)
+Vitals: HR 135 bpm | BP 111/88 mmHg | SpO2 93% | Temp 98.3°F
+Notes: Patient resting in chair, head of bed elevated.
+Night Shift (0000)
+Vitals: HR 118 bpm | BP 127/64 mmHg | SpO2 94% | Temp 98.0°F
+Notes: Strict I/O maintained. Output > Input by 1.2L this shift.
+
+--- Page 57 ---
+LABORATORY REPORT - DAY 14 (2026-05-14)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 6.1 K/uL (Ref: 4.5-11.0)
+HGB: 9.8 g/dL (Ref: 13.5-17.5)
+PLT: 152 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 134 mmol/L (Ref: 136-145)
+Potassium: 4.3 mmol/L (Ref: 3.5-5.0)
+Creatinine: 2.73 mg/dL (Ref: 0.6-1.2)
+
+--- Page 58 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 14
+(2026-05-14)
+Medication: Furosemide | Dose: 80 mg | Route: IV | Freq: BID
+Administered: Given as prescribed.
+Medication: Amiodarone | Dose: 1 mg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Heparin | Dose: 12 units/kg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Spironolactone | Dose: 25 mg | Route: PO | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 59 ---
+DISCHARGE PLANNING & SUMMARY
+Discharge Date: 2026-05-15
+DISCHARGE DIAGNOSES:
+Acute on Chronic Systolic Heart Failure, Atrial Fibrillation, Acute Kidney Injury (improved),
+Hyperkalemia (resolved).
+DISCHARGE MEDICATIONS:
+- Torsemide 40mg PO Daily
+- Metoprolol Succinate 50mg PO Daily
+- Apixaban 5mg PO BID
+- Empagliflozin 10mg PO Daily

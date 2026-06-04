@@ -1,0 +1,691 @@
+
+
+### patient_3.pdf ###
+--- Page 1 ---
+HOSPITAL ADMISSION RECORD
+PATIENT DEMOGRAPHICS
+Name: Sarah Jenkins
+Age: 65 years
+Gender: Female
+MRN: MRN-88291
+Admission Date: 2026-05-01
+PRESENTING COMPLAINTS
+Severe shortness of breath, fever, and persistent cough for 5 days. Worsening hypoxia.
+INITIAL DIAGNOSES
+Severe COVID-19 Pneumonia, ARDS, Hypoxic Respiratory Failure.
+
+--- Page 2 ---
+PHYSICIAN PROGRESS NOTE - DAY 1 (2026-05-01)
+SUBJECTIVE:
+Minimal spontaneous eye opening. Tolerating vent settings.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Continue lung-protective ventilation. Proning protocol.
+
+--- Page 3 ---
+NURSING FLOWSHEET - DAY 1 (2026-05-01)
+Morning Shift (0800)
+Vitals: HR 109 bpm | BP 91/85 mmHg | SpO2 91% | Temp 101.0°F
+Notes: Patient resting comfortably, no acute distress.
+Evening Shift (1600)
+Vitals: HR 115 bpm | BP 135/81 mmHg | SpO2 95% | Temp 99.1°F
+Notes: Arterial line dressing changed.
+Night Shift (0000)
+Vitals: HR 90 bpm | BP 109/54 mmHg | SpO2 90% | Temp 100.9°F
+Notes: Foley draining adequate clear yellow urine.
+
+--- Page 4 ---
+LABORATORY REPORT - DAY 1 (2026-05-01)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 13.6 K/uL (Ref: 4.5-11.0)
+HGB: 12.3 g/dL (Ref: 13.5-17.5)
+PLT: 327 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.08 mg/dL (Ref: 0.6-1.2)
+
+--- Page 5 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 1
+(2026-05-01)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 6 ---
+PHYSICIAN PROGRESS NOTE - DAY 2 (2026-05-02)
+SUBJECTIVE:
+Sedation paused, patient agitated and asynchronous with ventilator.
+OBJECTIVE:
+CXR shows diffuse bilateral infiltrates, unchanged.
+ASSESSMENT & PLAN:
+Wean sedation. Diuresis with furosemide.
+
+--- Page 7 ---
+NURSING FLOWSHEET - DAY 2 (2026-05-02)
+Morning Shift (0800)
+Vitals: HR 105 bpm | BP 100/51 mmHg | SpO2 93% | Temp 99.0°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Evening Shift (1600)
+Vitals: HR 106 bpm | BP 111/77 mmHg | SpO2 92% | Temp 99.3°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Night Shift (0000)
+Vitals: HR 92 bpm | BP 97/60 mmHg | SpO2 94% | Temp 98.5°F
+Notes: Arterial line dressing changed.
+
+--- Page 8 ---
+LABORATORY REPORT - DAY 2 (2026-05-02)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 16.2 K/uL (Ref: 4.5-11.0)
+HGB: 10.0 g/dL (Ref: 13.5-17.5)
+PLT: 235 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 135 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.18 mg/dL (Ref: 0.6-1.2)
+
+--- Page 9 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 2
+(2026-05-02)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 10 ---
+PHYSICIAN PROGRESS NOTE - DAY 3 (2026-05-03)
+SUBJECTIVE:
+Patient communicating with nods, passing SBT.
+OBJECTIVE:
+Extubated to high-flow nasal cannula at 40L/min.
+ASSESSMENT & PLAN:
+Transfer to step-down unit. Wean oxygen.
+
+--- Page 11 ---
+NURSING FLOWSHEET - DAY 3 (2026-05-03)
+Morning Shift (0800)
+Vitals: HR 81 bpm | BP 132/51 mmHg | SpO2 91% | Temp 101.2°F
+Notes: Patient resting comfortably, no acute distress.
+Evening Shift (1600)
+Vitals: HR 84 bpm | BP 110/76 mmHg | SpO2 92% | Temp 99.6°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 109 bpm | BP 104/54 mmHg | SpO2 95% | Temp 99.3°F
+Notes: Arterial line dressing changed.
+
+--- Page 12 ---
+LABORATORY REPORT - DAY 3 (2026-05-03)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 13.7 K/uL (Ref: 4.5-11.0)
+HGB: 10.3 g/dL (Ref: 13.5-17.5)
+PLT: 252 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.18 mg/dL (Ref: 0.6-1.2)
+
+--- Page 13 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 3
+(2026-05-03)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 14 ---
+PHYSICIAN PROGRESS NOTE - DAY 4 (2026-05-04)
+SUBJECTIVE:
+Sedation paused, patient agitated and asynchronous with ventilator.
+OBJECTIVE:
+Vent: PCV, PIP 30, PEEP 12, FiO2 60%. Bilateral crackles.
+ASSESSMENT & PLAN:
+Continue lung-protective ventilation. Proning protocol.
+
+--- Page 15 ---
+NURSING FLOWSHEET - DAY 4 (2026-05-04)
+Morning Shift (0800)
+Vitals: HR 85 bpm | BP 97/60 mmHg | SpO2 92% | Temp 100.6°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Evening Shift (1600)
+Vitals: HR 90 bpm | BP 109/60 mmHg | SpO2 89% | Temp 101.1°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Night Shift (0000)
+Vitals: HR 101 bpm | BP 116/82 mmHg | SpO2 95% | Temp 100.3°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+
+--- Page 16 ---
+LABORATORY REPORT - DAY 4 (2026-05-04)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 16.8 K/uL (Ref: 4.5-11.0)
+HGB: 10.4 g/dL (Ref: 13.5-17.5)
+PLT: 315 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 136 mmol/L (Ref: 136-145)
+Potassium: 4.2 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.1 mg/dL (Ref: 0.6-1.2)
+
+--- Page 17 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 4
+(2026-05-04)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 18 ---
+PHYSICIAN PROGRESS NOTE - DAY 5 (2026-05-05)
+SUBJECTIVE:
+Sedation paused, patient agitated and asynchronous with ventilator.
+OBJECTIVE:
+Vent: PCV, PIP 30, PEEP 12, FiO2 60%. Bilateral crackles.
+ASSESSMENT & PLAN:
+Transfer to step-down unit. Wean oxygen.
+
+--- Page 19 ---
+NURSING FLOWSHEET - DAY 5 (2026-05-05)
+Morning Shift (0800)
+Vitals: HR 85 bpm | BP 114/79 mmHg | SpO2 95% | Temp 98.0°F
+Notes: Patient resting comfortably, no acute distress.
+Evening Shift (1600)
+Vitals: HR 93 bpm | BP 126/51 mmHg | SpO2 88% | Temp 100.4°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 92 bpm | BP 90/79 mmHg | SpO2 93% | Temp 101.2°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 20 ---
+LABORATORY REPORT - DAY 5 (2026-05-05)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 15.4 K/uL (Ref: 4.5-11.0)
+HGB: 10.6 g/dL (Ref: 13.5-17.5)
+PLT: 339 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 144 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 0.85 mg/dL (Ref: 0.6-1.2)
+
+--- Page 21 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 5
+(2026-05-05)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 22 ---
+PHYSICIAN PROGRESS NOTE - DAY 6 (2026-05-06)
+SUBJECTIVE:
+Patient communicating with nods, passing SBT.
+OBJECTIVE:
+CXR shows diffuse bilateral infiltrates, unchanged.
+ASSESSMENT & PLAN:
+Transfer to step-down unit. Wean oxygen.
+
+--- Page 23 ---
+NURSING FLOWSHEET - DAY 6 (2026-05-06)
+Morning Shift (0800)
+Vitals: HR 84 bpm | BP 113/85 mmHg | SpO2 91% | Temp 99.6°F
+Notes: Arterial line dressing changed.
+Evening Shift (1600)
+Vitals: HR 111 bpm | BP 129/80 mmHg | SpO2 95% | Temp 99.6°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 105 bpm | BP 91/84 mmHg | SpO2 94% | Temp 101.4°F
+Notes: Foley draining adequate clear yellow urine.
+
+--- Page 24 ---
+LABORATORY REPORT - DAY 6 (2026-05-06)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 17.8 K/uL (Ref: 4.5-11.0)
+HGB: 11.9 g/dL (Ref: 13.5-17.5)
+PLT: 319 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 143 mmol/L (Ref: 136-145)
+Potassium: 3.8 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.04 mg/dL (Ref: 0.6-1.2)
+
+--- Page 25 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 6
+(2026-05-06)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 26 ---
+PHYSICIAN PROGRESS NOTE - DAY 7 (2026-05-07)
+SUBJECTIVE:
+Patient remains sedated and paralyzed. Intubated.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Complete course of Dexamethasone and Remdesivir.
+
+--- Page 27 ---
+NURSING FLOWSHEET - DAY 7 (2026-05-07)
+Morning Shift (0800)
+Vitals: HR 100 bpm | BP 127/67 mmHg | SpO2 95% | Temp 98.1°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Evening Shift (1600)
+Vitals: HR 108 bpm | BP 132/60 mmHg | SpO2 91% | Temp 100.7°F
+Notes: Patient resting comfortably, no acute distress.
+Night Shift (0000)
+Vitals: HR 88 bpm | BP 127/68 mmHg | SpO2 93% | Temp 98.4°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 28 ---
+LABORATORY REPORT - DAY 7 (2026-05-07)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 14.9 K/uL (Ref: 4.5-11.0)
+HGB: 12.4 g/dL (Ref: 13.5-17.5)
+PLT: 321 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 3.6 mmol/L (Ref: 3.5-5.0)
+Creatinine: 0.96 mg/dL (Ref: 0.6-1.2)
+
+--- Page 29 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 7
+(2026-05-07)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 30 ---
+SPECIALIST CONSULTATION - DAY 7 (2026-05-07)
+Consulting Service: Pulmonology
+Impression: Resolving ARDS secondary to COVID-19. Recommend aggressive pulmonary hygiene,
+structured ventilator weaning protocol. Will follow daily.
+
+--- Page 31 ---
+PHYSICIAN PROGRESS NOTE - DAY 8 (2026-05-08)
+SUBJECTIVE:
+Patient communicating with nods, passing SBT.
+OBJECTIVE:
+Extubated to high-flow nasal cannula at 40L/min.
+ASSESSMENT & PLAN:
+Wean sedation. Diuresis with furosemide.
+
+--- Page 32 ---
+NURSING FLOWSHEET - DAY 8 (2026-05-08)
+Morning Shift (0800)
+Vitals: HR 85 bpm | BP 134/75 mmHg | SpO2 91% | Temp 100.8°F
+Notes: Arterial line dressing changed.
+Evening Shift (1600)
+Vitals: HR 92 bpm | BP 100/52 mmHg | SpO2 89% | Temp 98.6°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 92 bpm | BP 120/54 mmHg | SpO2 88% | Temp 99.7°F
+Notes: Arterial line dressing changed.
+
+--- Page 33 ---
+LABORATORY REPORT - DAY 8 (2026-05-08)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 16.6 K/uL (Ref: 4.5-11.0)
+HGB: 11.0 g/dL (Ref: 13.5-17.5)
+PLT: 319 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 139 mmol/L (Ref: 136-145)
+Potassium: 3.9 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.0 mg/dL (Ref: 0.6-1.2)
+
+--- Page 34 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 8
+(2026-05-08)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 35 ---
+PHYSICIAN PROGRESS NOTE - DAY 9 (2026-05-09)
+SUBJECTIVE:
+Minimal spontaneous eye opening. Tolerating vent settings.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Continue lung-protective ventilation. Proning protocol.
+
+--- Page 36 ---
+NURSING FLOWSHEET - DAY 9 (2026-05-09)
+Morning Shift (0800)
+Vitals: HR 105 bpm | BP 97/82 mmHg | SpO2 92% | Temp 99.5°F
+Notes: Patient resting comfortably, no acute distress.
+Evening Shift (1600)
+Vitals: HR 91 bpm | BP 128/81 mmHg | SpO2 94% | Temp 101.4°F
+Notes: Arterial line dressing changed.
+Night Shift (0000)
+Vitals: HR 87 bpm | BP 100/68 mmHg | SpO2 88% | Temp 99.4°F
+Notes: Arterial line dressing changed.
+
+--- Page 37 ---
+LABORATORY REPORT - DAY 9 (2026-05-09)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 12.6 K/uL (Ref: 4.5-11.0)
+HGB: 12.2 g/dL (Ref: 13.5-17.5)
+PLT: 244 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 141 mmol/L (Ref: 136-145)
+Potassium: 4.2 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.27 mg/dL (Ref: 0.6-1.2)
+
+--- Page 38 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 9
+(2026-05-09)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 39 ---
+PHYSICIAN PROGRESS NOTE - DAY 10 (2026-05-10)
+SUBJECTIVE:
+Patient communicating with nods, passing SBT.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Transfer to step-down unit. Wean oxygen.
+
+--- Page 40 ---
+NURSING FLOWSHEET - DAY 10 (2026-05-10)
+Morning Shift (0800)
+Vitals: HR 80 bpm | BP 98/70 mmHg | SpO2 93% | Temp 99.4°F
+Notes: Arterial line dressing changed.
+Evening Shift (1600)
+Vitals: HR 97 bpm | BP 129/73 mmHg | SpO2 88% | Temp 98.9°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Night Shift (0000)
+Vitals: HR 112 bpm | BP 97/77 mmHg | SpO2 89% | Temp 100.6°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 41 ---
+LABORATORY REPORT - DAY 10 (2026-05-10)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 16.0 K/uL (Ref: 4.5-11.0)
+HGB: 12.2 g/dL (Ref: 13.5-17.5)
+PLT: 337 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 142 mmol/L (Ref: 136-145)
+Potassium: 4.4 mmol/L (Ref: 3.5-5.0)
+Creatinine: 0.85 mg/dL (Ref: 0.6-1.2)
+
+--- Page 42 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 10
+(2026-05-10)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 43 ---
+PHYSICIAN PROGRESS NOTE - DAY 11 (2026-05-11)
+SUBJECTIVE:
+Patient remains sedated and paralyzed. Intubated.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Continue lung-protective ventilation. Proning protocol.
+
+--- Page 44 ---
+NURSING FLOWSHEET - DAY 11 (2026-05-11)
+Morning Shift (0800)
+Vitals: HR 109 bpm | BP 139/74 mmHg | SpO2 94% | Temp 101.3°F
+Notes: Foley draining adequate clear yellow urine.
+Evening Shift (1600)
+Vitals: HR 111 bpm | BP 122/83 mmHg | SpO2 95% | Temp 100.9°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 111 bpm | BP 91/71 mmHg | SpO2 88% | Temp 100.5°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 45 ---
+LABORATORY REPORT - DAY 11 (2026-05-11)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 17.6 K/uL (Ref: 4.5-11.0)
+HGB: 12.0 g/dL (Ref: 13.5-17.5)
+PLT: 287 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 137 mmol/L (Ref: 136-145)
+Potassium: 3.7 mmol/L (Ref: 3.5-5.0)
+Creatinine: 0.89 mg/dL (Ref: 0.6-1.2)
+
+--- Page 46 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 11
+(2026-05-11)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 47 ---
+PHYSICIAN PROGRESS NOTE - DAY 12 (2026-05-12)
+SUBJECTIVE:
+Patient communicating with nods, passing SBT.
+OBJECTIVE:
+Vent: PCV, PIP 30, PEEP 12, FiO2 60%. Bilateral crackles.
+ASSESSMENT & PLAN:
+Complete course of Dexamethasone and Remdesivir.
+
+--- Page 48 ---
+NURSING FLOWSHEET - DAY 12 (2026-05-12)
+Morning Shift (0800)
+Vitals: HR 101 bpm | BP 121/83 mmHg | SpO2 88% | Temp 98.5°F
+Notes: Patient resting comfortably, no acute distress.
+Evening Shift (1600)
+Vitals: HR 83 bpm | BP 139/68 mmHg | SpO2 89% | Temp 101.5°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 96 bpm | BP 96/63 mmHg | SpO2 89% | Temp 99.9°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 49 ---
+LABORATORY REPORT - DAY 12 (2026-05-12)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 15.1 K/uL (Ref: 4.5-11.0)
+HGB: 12.4 g/dL (Ref: 13.5-17.5)
+PLT: 231 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 140 mmol/L (Ref: 136-145)
+Potassium: 3.9 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.09 mg/dL (Ref: 0.6-1.2)
+
+--- Page 50 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 12
+(2026-05-12)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 51 ---
+PHYSICIAN PROGRESS NOTE - DAY 13 (2026-05-13)
+SUBJECTIVE:
+Patient remains sedated and paralyzed. Intubated.
+OBJECTIVE:
+Vent: PCV, PIP 30, PEEP 12, FiO2 60%. Bilateral crackles.
+ASSESSMENT & PLAN:
+Complete course of Dexamethasone and Remdesivir.
+
+--- Page 52 ---
+NURSING FLOWSHEET - DAY 13 (2026-05-13)
+Morning Shift (0800)
+Vitals: HR 90 bpm | BP 134/54 mmHg | SpO2 94% | Temp 101.0°F
+Notes: Foley draining adequate clear yellow urine.
+Evening Shift (1600)
+Vitals: HR 112 bpm | BP 97/65 mmHg | SpO2 92% | Temp 99.8°F
+Notes: Arterial line dressing changed.
+Night Shift (0000)
+Vitals: HR 82 bpm | BP 102/71 mmHg | SpO2 90% | Temp 100.0°F
+Notes: Foley draining adequate clear yellow urine.
+
+--- Page 53 ---
+LABORATORY REPORT - DAY 13 (2026-05-13)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 12.8 K/uL (Ref: 4.5-11.0)
+HGB: 12.4 g/dL (Ref: 13.5-17.5)
+PLT: 333 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 136 mmol/L (Ref: 136-145)
+Potassium: 4.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.01 mg/dL (Ref: 0.6-1.2)
+
+--- Page 54 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 13
+(2026-05-13)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 55 ---
+PHYSICIAN PROGRESS NOTE - DAY 14 (2026-05-14)
+SUBJECTIVE:
+Minimal spontaneous eye opening. Tolerating vent settings.
+OBJECTIVE:
+Vent: PCV, PIP 30, PEEP 12, FiO2 60%. Bilateral crackles.
+ASSESSMENT & PLAN:
+Complete course of Dexamethasone and Remdesivir.
+
+--- Page 56 ---
+NURSING FLOWSHEET - DAY 14 (2026-05-14)
+Morning Shift (0800)
+Vitals: HR 112 bpm | BP 121/59 mmHg | SpO2 91% | Temp 100.8°F
+Notes: Turned and positioned. Suctioned copious thick secretions.
+Evening Shift (1600)
+Vitals: HR 103 bpm | BP 98/61 mmHg | SpO2 90% | Temp 100.3°F
+Notes: Foley draining adequate clear yellow urine.
+Night Shift (0000)
+Vitals: HR 94 bpm | BP 100/60 mmHg | SpO2 93% | Temp 99.5°F
+Notes: Patient resting comfortably, no acute distress.
+
+--- Page 57 ---
+LABORATORY REPORT - DAY 14 (2026-05-14)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 17.1 K/uL (Ref: 4.5-11.0)
+HGB: 11.3 g/dL (Ref: 13.5-17.5)
+PLT: 294 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 139 mmol/L (Ref: 136-145)
+Potassium: 3.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 0.98 mg/dL (Ref: 0.6-1.2)
+
+--- Page 58 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 14
+(2026-05-14)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 59 ---
+PHYSICIAN PROGRESS NOTE - DAY 15 (2026-05-15)
+SUBJECTIVE:
+Sedation paused, patient agitated and asynchronous with ventilator.
+OBJECTIVE:
+Vent: PRVC, PEEP 10, FiO2 50%. ABG shows compensated resp acidosis.
+ASSESSMENT & PLAN:
+Transfer to step-down unit. Wean oxygen.
+
+--- Page 60 ---
+NURSING FLOWSHEET - DAY 15 (2026-05-15)
+Morning Shift (0800)
+Vitals: HR 97 bpm | BP 120/83 mmHg | SpO2 91% | Temp 98.5°F
+Notes: Arterial line dressing changed.
+Evening Shift (1600)
+Vitals: HR 88 bpm | BP 114/55 mmHg | SpO2 92% | Temp 98.7°F
+Notes: Arterial line dressing changed.
+Night Shift (0000)
+Vitals: HR 90 bpm | BP 134/83 mmHg | SpO2 90% | Temp 100.4°F
+Notes: Arterial line dressing changed.
+
+--- Page 61 ---
+LABORATORY REPORT - DAY 15 (2026-05-15)
+COMPLETE BLOOD COUNT (CBC)
+WBC: 13.6 K/uL (Ref: 4.5-11.0)
+HGB: 12.1 g/dL (Ref: 13.5-17.5)
+PLT: 331 K/uL (Ref: 150-450)
+BASIC METABOLIC PANEL (BMP)
+Sodium: 145 mmol/L (Ref: 136-145)
+Potassium: 3.5 mmol/L (Ref: 3.5-5.0)
+Creatinine: 1.19 mg/dL (Ref: 0.6-1.2)
+
+--- Page 62 ---
+MEDICATION ADMINISTRATION RECORD (MAR) - DAY 15
+(2026-05-15)
+Medication: Propofol | Dose: 10-50 mcg/kg/min | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Fentanyl | Dose: 25-100 mcg/hr | Route: IV | Freq: Continuous
+Administered: Given as prescribed.
+Medication: Dexamethasone | Dose: 6 mg | Route: IV | Freq: Daily
+Administered: Given as prescribed.
+Medication: Enoxaparin | Dose: 40 mg | Route: SC | Freq: Daily
+Administered: Given as prescribed.
+
+--- Page 63 ---
+DISCHARGE PLANNING & SUMMARY
+Discharge Date: 2026-05-16
+DISCHARGE DIAGNOSES:
+COVID-19 Pneumonia (Resolved), ARDS (Recovered), Critical Illness Myopathy.
+DISCHARGE MEDICATIONS:
+- Apixaban 2.5mg PO BID
+- Pantoprazole 40mg PO Daily
+- Albuterol Inhaler 2 puffs q4h PRN
